@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-11-16T14:50:27",
+    "severity": "HIGH",
+    "category": "unauthorized-advertisement",
+    "src": "172.21.0.1",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "advertisement from non-allowlisted source for 'ipp://172.21.0.1:6310/printers/EvilPrinter'"
+  },
+  {
+    "timestamp": "2026-11-16T14:50:27",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T14:50:27",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T14:50:27",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  }
+]

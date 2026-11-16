@@ -1,0 +1,3 @@
+# Authorised printer sources, one IP per line. The attacker (172.21.0.1) is not
+# listed, so its ads and callbacks are flagged as unauthorised.
+172.21.0.50   # printer

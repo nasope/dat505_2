@@ -1,0 +1,101 @@
+[
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "HIGH",
+    "category": "unauthorized-advertisement",
+    "src": "172.21.0.1",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "advertisement from non-allowlisted source for 'ipp://172.21.0.1:6310/printers/EvilPrinter'"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "HIGH",
+    "category": "unauthorized-advertisement",
+    "src": "192.168.0.123",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "advertisement from non-allowlisted source for 'ipp://172.21.0.1:6310/printers/EvilPrinter'"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "HIGH",
+    "category": "unauthorized-advertisement",
+    "src": "172.21.0.1",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "advertisement from non-allowlisted source for 'ipp://172.21.0.1:6310/../../etc'"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "HIGH",
+    "category": "malformed-fields",
+    "src": "172.21.0.1",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "injection/control chars in make-model; oversized make-model (532 bytes)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "HIGH",
+    "category": "unauthorized-advertisement",
+    "src": "172.21.0.1",
+    "dst": "172.21.0.2",
+    "proto": "UDP/631",
+    "detail": "advertisement from non-allowlisted source for 'https://172.21.0.1:6311/printers/EvilPrinter'"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  },
+  {
+    "timestamp": "2026-11-16T15:00:34",
+    "severity": "MEDIUM",
+    "category": "ipp-callback",
+    "src": "172.21.0.2",
+    "dst": "172.21.0.1",
+    "proto": "TCP/6310",
+    "detail": "connection to advertised printer port (possible callback)"
+  }
+]
